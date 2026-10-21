@@ -525,11 +525,11 @@
 <script setup>
 import { ref, reactive, computed } from 'vue'
 import { ElMessage } from 'element-plus'
-import { GetKeyAndValueByType } from "@/api/sysDict"
-import { GetAssetLedgerByConditionAndPage } from "@/api/assetControl"
-import { SaveAssetAccounting } from "@/api/assetAccounting"
+import { GetKeyAndValueByType } from "@/api/system/sysDict"
+import { GetAssetLedgerByConditionAndPage } from "@/api/assetControlArea/assetControl"
+import { SaveAssetAccounting } from "@/api/assetControlArea/assetAccounting"
 import {useFullscreenDialog} from "@/hooks/useFullscreenDialog";
-import {UpdateLifeMemoryStatusById} from "@/api/memoryReception";
+import {UpdateLifeMemoryStatusById} from "@/api/memoryReceptionArea/memoryReception";
 
 // Props
 const props = defineProps({

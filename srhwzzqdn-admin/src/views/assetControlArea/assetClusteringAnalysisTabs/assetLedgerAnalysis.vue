@@ -96,7 +96,7 @@ import {
   GetAssetStatusGroup,
   GetAssetAmountRank,
   GetInvestmentReturnAnalysis
-} from '@/api/assetClusteringAnalysis'
+} from '@/api/assetControlArea/assetClusteringAnalysis'
 
 // 图表实例
 const assetTypeChart = ref(null)

@@ -220,7 +220,7 @@
 import { ref, onMounted } from 'vue'
 import { ElMessage } from 'element-plus'
 import { DataAnalysis, Refresh } from '@element-plus/icons-vue'
-import { GetFundamentalStocks } from '@/api/stockAsset'
+import { GetFundamentalStocks } from '@/api/assetControlArea/stockAsset'
 
 const loading = ref(false)
 const screenData = ref(null)

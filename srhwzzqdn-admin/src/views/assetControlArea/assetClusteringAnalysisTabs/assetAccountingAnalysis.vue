@@ -100,7 +100,7 @@ import {
   GetExpenseStructureGroup,
   GetSpendingTypeGroup,
   GetIncomeSourceGroup
-} from '@/api/assetClusteringAnalysis'
+} from '@/api/assetControlArea/assetClusteringAnalysis'
 
 // 时间范围
 const dateRange = ref([])

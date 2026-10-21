@@ -127,9 +127,9 @@ import {
   DeleteRoleById,
   GetSysRoleListByPage,
   SaveRole,
-} from '@/api/sysRole'
+} from '@/api/system/sysRole'
 import { ElMessage, ElMessageBox } from 'element-plus'
-import { getAllMenus } from '@/api/SysMenu'
+import { getAllMenus } from '@/api/system/sysMenu'
 
 //---------------------分配菜单-------------------
 const defaultProps = {

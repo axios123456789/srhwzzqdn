@@ -212,8 +212,8 @@
 import { ref, computed, onMounted } from 'vue'
 import { ElMessage } from 'element-plus'
 import { Refresh, Lightning, MagicStick } from '@element-plus/icons-vue'
-import { GetShortTermStocks, RefreshShortTermStocks, GetShortTermExperience, ReviewShortTermPicks } from '@/api/stockAsset'
-import { GetSysCodeByType } from '@/api/sysDict'
+import { GetShortTermStocks, RefreshShortTermStocks, GetShortTermExperience, ReviewShortTermPicks } from '@/api/assetControlArea/stockAsset'
+import { GetSysCodeByType } from '@/api/system/sysDict'
 
 const loading = ref(false)
 const reviewing = ref(false)

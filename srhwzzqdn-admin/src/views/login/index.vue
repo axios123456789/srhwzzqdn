@@ -173,7 +173,7 @@ import ChangeLang from '@/layout/components/Topbar/ChangeLang.vue'
 import useLang from '@/i18n/useLang'
 import { useApp } from '@/pinia/modules/app'
 import { ElMessage, ElMessageBox } from 'element-plus'
-import { DeleteUserById } from '@/api/sysUser'
+import { DeleteUserById } from '@/api/system/sysUser'
 
 export default defineComponent({
   components: { ChangeLang },

@@ -214,7 +214,7 @@
 import { ref, reactive, onMounted, watch } from 'vue'
 import { ElMessage, ElMessageBox } from 'element-plus'
 import { Search, Refresh, DocumentAdd, Delete, Edit, View } from '@element-plus/icons-vue'
-import { GetKeyAndValueByType } from "@/api/sysDict"
+import { GetKeyAndValueByType } from "@/api/system/sysDict"
 import { GetTradeRecordByConditionAndPage, SaveTradeRecord, DeleteTradeRecordById, DeleteAllTradeRecordByIds } from "@/api/trialExecutionArea/tradeRecord"
 import { getDisplayText } from "@/utils/common"
 

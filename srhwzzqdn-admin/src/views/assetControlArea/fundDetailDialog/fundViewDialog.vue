@@ -776,8 +776,8 @@
 import { computed, ref, watch, nextTick, onBeforeUnmount, reactive, onMounted } from 'vue'
 import { Coin, Close, FullScreen, Aim, Document, Discount, Wallet, TrendCharts, List, Money, DataAnalysis, Grid, User, Loading } from '@element-plus/icons-vue'
 import * as echarts from 'echarts'
-import { GetFundNavByConditionAndPage, GetNaveChartsByCondition, GetFundManagerAnalysisByCode, GetFundHoldingByCode, GetFundTransactionByConditionAndPage, GetFundDividendByConditionAndPage, GetFundRiskPerformanceByCode, GetFundPortfolioByConditionAndPage, GetPerformanceAnalysisByCondition } from "@/api/fundAsset"
-import { GetKeyAndValueByType } from "@/api/sysDict"
+import { GetFundNavByConditionAndPage, GetNaveChartsByCondition, GetFundManagerAnalysisByCode, GetFundHoldingByCode, GetFundTransactionByConditionAndPage, GetFundDividendByConditionAndPage, GetFundRiskPerformanceByCode, GetFundPortfolioByConditionAndPage, GetPerformanceAnalysisByCondition } from "@/api/assetControlArea/fundAsset"
+import { GetKeyAndValueByType } from "@/api/system/sysDict"
 import { ElMessage } from 'element-plus'
 
 const props = defineProps({

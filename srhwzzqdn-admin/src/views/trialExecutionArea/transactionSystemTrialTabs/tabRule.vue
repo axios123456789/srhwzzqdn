@@ -309,7 +309,7 @@
 import { ref, reactive, onMounted, onBeforeUnmount, nextTick, computed } from 'vue'
 import { ElMessage, ElMessageBox } from 'element-plus'
 import { Search, Refresh, DocumentAdd, Delete, Edit } from '@element-plus/icons-vue'
-import { GetKeyAndValueByType } from "@/api/sysDict"
+import { GetKeyAndValueByType } from "@/api/system/sysDict"
 import { GetTransactionRuleList, SaveTransactionRule, DeleteTransactionRuleById, DeleteAllTransactionRuleByIds } from "@/api/trialExecutionArea/transactionSystemTrial"
 import { getDisplayText } from "@/utils/common"
 

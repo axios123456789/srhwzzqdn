@@ -537,13 +537,13 @@ import {
   GetAdministrative,
   GetAllSysCode,
   GetKeyAndValueByType,
-} from '@/api/sysDict'
+} from '@/api/system/sysDict'
 import {
   GetWorkMemoryByConditionAndPage,
   SaveWorkMemory,
   DeleteWorkMemoryById,
   DeleteAllWorkMemoryByIds,
-} from '@/api/memoryReception'
+} from '@/api/memoryReceptionArea/memoryReception'
 import { getTodayTimeRange } from '@/utils/common'
 import { useApp } from '@/pinia/modules/app'
 import { ElMessage, ElMessageBox } from 'element-plus'

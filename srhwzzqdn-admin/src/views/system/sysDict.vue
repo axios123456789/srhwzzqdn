@@ -639,14 +639,14 @@ import {
   UpdateConfig,
   DeleteConfigById,
   AiFetchLatestConfig,
-} from '@/api/sysDict'
+} from '@/api/system/sysDict'
 import { ElMessage, ElMessageBox } from 'element-plus'
 import {
   DeleteMapperConfigurationById,
   GetMapperConfigByConditionAndPage,
   GetMapperConfigByType,
   SaveConfiguration,
-} from '@/api/mapperConfiguration'
+} from '@/api/system/mapperConfiguration'
 import { MagicStick } from '@element-plus/icons-vue'
 //-----------------------------------------------tab标签页切换------------------------------------
 const viewDictType = ref(1)

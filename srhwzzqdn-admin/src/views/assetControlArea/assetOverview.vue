@@ -370,9 +370,9 @@
 <script setup>
 import { ref, reactive, computed, onMounted } from "vue"
 import { ElMessage, ElMessageBox } from "element-plus"
-import { GetAssetLedgerByConditionAndPage, SaveAssetLedger, DeleteAssetLedgerById, DeleteAllAssetLedgerByIds } from "@/api/assetControl"
-import { GetKeyAndValueByType } from "@/api/sysDict"
-import { GetFundBaseDataByFundCode } from "@/api/fundAsset"
+import { GetAssetLedgerByConditionAndPage, SaveAssetLedger, DeleteAssetLedgerById, DeleteAllAssetLedgerByIds } from "@/api/assetControlArea/assetControl"
+import { GetKeyAndValueByType } from "@/api/system/sysDict"
+import { GetFundBaseDataByFundCode } from "@/api/assetControlArea/fundAsset"
 import { useExport } from "@/components/Export/hooks/useExport"
 import ExportDialog from '@/components/Export/ExportDialog.vue'
 import FundViewDialog from './fundDetailDialog/fundViewDialog.vue'

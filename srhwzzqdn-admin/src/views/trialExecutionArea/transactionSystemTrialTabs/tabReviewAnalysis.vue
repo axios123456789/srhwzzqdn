@@ -83,7 +83,7 @@
 import { ref, onMounted, onBeforeUnmount, nextTick } from 'vue'
 import { ElMessage } from 'element-plus'
 import { Download } from '@element-plus/icons-vue'
-import { GetKeyAndValueByType } from "@/api/sysDict"
+import { GetKeyAndValueByType } from "@/api/system/sysDict"
 import { GetReviewReport, AiGenerateReviewReport } from "@/api/trialExecutionArea/reviewAnalysis"
 import * as echarts from 'echarts'
 import { getDisplayText } from "@/utils/common"

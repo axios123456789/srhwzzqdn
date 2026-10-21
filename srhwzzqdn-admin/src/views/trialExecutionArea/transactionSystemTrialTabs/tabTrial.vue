@@ -542,7 +542,7 @@
 import { ref, reactive, onMounted } from 'vue'
 import { ElMessage, ElMessageBox } from 'element-plus'
 import { Search, Refresh, DocumentAdd, Delete, Download, View, Edit, MagicStick } from '@element-plus/icons-vue'
-import { GetKeyAndValueByType } from "@/api/sysDict"
+import { GetKeyAndValueByType } from "@/api/system/sysDict"
 import { GetTransactionSystemTrialByConditionAndPage, SaveTransactionSystemTrial, DeleteTransactionSystemTrialById, DeleteAllTransactionSystemTrialByIds, GetTransactionRuleList, AutoGenerateTradePlan } from "@/api/trialExecutionArea/transactionSystemTrial"
 import { getDisplayText } from "@/utils/common"
 import { useExport } from "@/components/Export/hooks/useExport"

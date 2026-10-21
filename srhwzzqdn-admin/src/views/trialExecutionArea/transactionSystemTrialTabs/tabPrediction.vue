@@ -347,7 +347,7 @@
 import { ref, reactive, onMounted, computed } from 'vue'
 import { ElMessage, ElMessageBox } from 'element-plus'
 import { Search, Refresh, DocumentAdd, Delete, Edit, View, Wallet } from '@element-plus/icons-vue'
-import { GetKeyAndValueByType } from "@/api/sysDict"
+import { GetKeyAndValueByType } from "@/api/system/sysDict"
 import { GetPredictionByConditionAndPage, SavePrediction, DeletePredictionById, DeleteAllPredictionByIds, GetSimulateLedgerList, SaveSimulateLedger, DeleteSimulateLedgerById, DeleteAllSimulateLedger, AiPredict } from "@/api/trialExecutionArea/predictionSimulate"
 import { getDisplayText } from "@/utils/common"
 

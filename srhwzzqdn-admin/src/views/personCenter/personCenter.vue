@@ -1327,7 +1327,7 @@ import {
   GetAdministrative,
   GetKeyAndValueByType,
   GetSysCodeByType,
-} from '@/api/sysDict'
+} from '@/api/system/sysDict'
 import { useApp } from '@/pinia/modules/app'
 import { dayjs, ElMessageBox } from 'element-plus'
 import { ElMessage } from 'element-plus'
@@ -1335,7 +1335,7 @@ import {
   DeletePersonSchoolInfoById,
   EditPersonInfo,
   GetPersonInfo,
-} from '@/api/sysPersonInfo'
+} from '@/api/personCenter/sysPersonInfo'
 import { Warning } from '@element-plus/icons-vue'
 // 新增的导入
 import { saveAs } from 'file-saver'

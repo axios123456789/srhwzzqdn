@@ -510,8 +510,8 @@
 <script setup>
 import {onMounted, ref} from "vue";
 import {getTodayTimeRange} from "@/utils/common";
-import {GetAdministrative, GetKeyAndValueByType} from "@/api/sysDict";
-import {GetLifeMemoryByConditionAndPage, SaveLifeMemory, DeleteLifeMemoryById, DeleteAllLifeMemoryByIds} from "@/api/memoryReception";
+import {GetAdministrative, GetKeyAndValueByType} from "@/api/system/sysDict";
+import {GetLifeMemoryByConditionAndPage, SaveLifeMemory, DeleteLifeMemoryById, DeleteAllLifeMemoryByIds} from "@/api/memoryReceptionArea/memoryReception";
 import {useApp} from "@/pinia/modules/app";
 import {useFullscreenDialog} from "@/hooks/useFullscreenDialog";
 import {ElMessage, ElMessageBox} from "element-plus";

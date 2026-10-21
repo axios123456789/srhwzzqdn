@@ -1036,7 +1036,7 @@
 <script setup>
 import MemoryRelationDialog from '@/views/memoryReceptionArea/receptionAreaComm/memoryRelationDialog.vue'
 import { onMounted, ref, computed, watch, nextTick } from 'vue'
-import { GetAdministrative, GetKeyAndValueByType } from '@/api/sysDict'
+import { GetAdministrative, GetKeyAndValueByType } from '@/api/system/sysDict'
 import {
   DeleteAllRowMemoryByIds,
   DeleteRowMemoryById,
@@ -1044,10 +1044,10 @@ import {
   GetMemoryConfigurationByTimeType,
   GetRowMemoryByConditionAndPage,
   SaveRowMemory,
-} from '@/api/memoryReception'
+} from '@/api/memoryReceptionArea/memoryReception'
 import { useApp } from '@/pinia/modules/app'
 import { ElMessage, ElMessageBox } from 'element-plus'
-import { GetAllMapperConfigByType } from '@/api/mapperConfiguration'
+import { GetAllMapperConfigByType } from '@/api/system/mapperConfiguration'
 import * as XLSX from 'xlsx'
 import { saveAs } from 'file-saver'
 import dayjs from 'dayjs'

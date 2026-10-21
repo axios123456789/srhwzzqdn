@@ -996,7 +996,7 @@ import {
   AnalyzeStock,
   GetStockTrend,
   GetChipAnalysis,
-} from '@/api/stockAsset'
+} from '@/api/assetControlArea/stockAsset'
 
 const stockCodeInput = ref('')
 const fetchLoading = ref(false)

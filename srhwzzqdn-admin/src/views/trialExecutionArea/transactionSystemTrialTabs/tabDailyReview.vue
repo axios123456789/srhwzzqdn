@@ -272,7 +272,7 @@
 import { ref, reactive, onMounted, watch } from 'vue'
 import { ElMessage, ElMessageBox } from 'element-plus'
 import { Search, Refresh, DocumentAdd, Delete, Edit, View, MagicStick, Download } from '@element-plus/icons-vue'
-import { GetKeyAndValueByType } from "@/api/sysDict"
+import { GetKeyAndValueByType } from "@/api/system/sysDict"
 import { GetDailyReviewByConditionAndPage, SaveDailyReview, DeleteDailyReviewById, DeleteAllDailyReviewByIds, AiGenerateDailyReview, AiAnalyzeTargets, FetchRealtimeMarketData } from "@/api/trialExecutionArea/dailyReview"
 import { StatTradeByReviewDate } from "@/api/trialExecutionArea/tradeRecord"
 import { getDisplayText } from "@/utils/common"

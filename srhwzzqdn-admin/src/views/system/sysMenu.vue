@@ -62,7 +62,7 @@
 //引入调用的方法
 import { ref, onMounted } from 'vue'
 import { ElMessage, ElMessageBox } from 'element-plus'
-import { addMenu, deleteMenuById, findNodes, updateMenu } from '@/api/SysMenu'
+import { addMenu, deleteMenuById, findNodes, updateMenu } from '@/api/system/sysMenu'
 
 // 定义表格数据模型
 const list = ref([])

@@ -561,7 +561,7 @@
 import { ref, computed, onMounted, onBeforeUnmount, watch } from 'vue'
 import { ElMessage } from 'element-plus'
 import { TrendCharts, Refresh, MagicStick, Clock } from '@element-plus/icons-vue'
-import { GetRealtimeAnalysis, AnalyzeMarketWithAi, GetTodayMarketAnalysis, GetMarketHistoryList, GetMarketHistoryReview, GetMarketCycleAnalysis, AnalyzeMarketCycleWithAi } from '@/api/stockAsset'
+import { GetRealtimeAnalysis, AnalyzeMarketWithAi, GetTodayMarketAnalysis, GetMarketHistoryList, GetMarketHistoryReview, GetMarketCycleAnalysis, AnalyzeMarketCycleWithAi } from '@/api/assetControlArea/stockAsset'
 
 const data = ref(null)
 const ai = ref(null)

@@ -583,9 +583,9 @@
 <script setup>
 import { ref, reactive, onMounted } from 'vue'
 import { ElMessage, ElMessageBox } from 'element-plus'
-import { GetKeyAndValueByType } from "@/api/sysDict"
-import { GetAssetAccountingByConditionAndPage, SaveAssetAccounting, DeleteAssetAccountingById, DeleteAllAssetAccountingByIds } from "@/api/assetAccounting"
-import { GetAssetLedgerByConditionAndPage } from "@/api/assetControl"
+import { GetKeyAndValueByType } from "@/api/system/sysDict"
+import { GetAssetAccountingByConditionAndPage, SaveAssetAccounting, DeleteAssetAccountingById, DeleteAllAssetAccountingByIds } from "@/api/assetControlArea/assetAccounting"
+import { GetAssetLedgerByConditionAndPage } from "@/api/assetControlArea/assetControl"
 import { getTodayTimeRange } from "@/utils/common"
 import { useExport } from "@/components/Export/hooks/useExport"
 import ExportDialog from '@/components/Export/ExportDialog.vue'

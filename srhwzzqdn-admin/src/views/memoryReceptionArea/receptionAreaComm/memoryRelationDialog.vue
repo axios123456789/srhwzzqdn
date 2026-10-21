@@ -576,10 +576,10 @@
 
 <script setup>
 import {computed, ref, watch} from 'vue'
-import {GetAdministrative, GetAllSysCode, GetKeyAndValueByType} from "@/api/sysDict";
+import {GetAdministrative, GetAllSysCode, GetKeyAndValueByType} from "@/api/system/sysDict";
 import {ElMessage} from "element-plus";
 import {useApp} from "@/pinia/modules/app";
-import {MemoryAssociation} from "@/api/memoryReception";
+import {MemoryAssociation} from "@/api/memoryReceptionArea/memoryReception";
 import {useFullscreenDialog} from "@/hooks/useFullscreenDialog";
 
 // 在需要全屏的组件中使用 Hook

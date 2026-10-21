@@ -379,8 +379,8 @@ import { ElMessage, ElMessageBox } from 'element-plus'
 import { Coin, Search, Download, Refresh, Delete, Edit, TrendCharts } from '@element-plus/icons-vue'
 import FundDetailDialog from './fundDetailDialog/fundDetailDialog.vue'
 import FundViewDialog from './fundDetailDialog/fundViewDialog.vue'
-import { GetKeyAndValueByType } from "@/api/sysDict"
-import { GetFundBaseDataByCode, GetFundBaseDataByConditionAndPage, GetFundNavByConditionAndPage, UpdateFundBaseAsset, UpdateFundManagerAnalysis, UpdateFundHolding, DeleteFundDataByCode, DeleteFundDataByCodes, CalculateAllFundPerformance } from "@/api/fundAsset"
+import { GetKeyAndValueByType } from "@/api/system/sysDict"
+import { GetFundBaseDataByCode, GetFundBaseDataByConditionAndPage, GetFundNavByConditionAndPage, UpdateFundBaseAsset, UpdateFundManagerAnalysis, UpdateFundHolding, DeleteFundDataByCode, DeleteFundDataByCodes, CalculateAllFundPerformance } from "@/api/assetControlArea/fundAsset"
 import { useExport } from "@/components/Export/hooks/useExport"
 import ExportDialog from '@/components/Export/ExportDialog.vue'
 

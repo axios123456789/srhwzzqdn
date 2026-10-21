@@ -883,8 +883,8 @@ import { ref, reactive, computed, watch, onMounted } from 'vue'
 import { ElMessage } from 'element-plus'
 import { Close, Check, Search, Refresh, Plus, FullScreen, Aim, Download, User } from '@element-plus/icons-vue'
 import {useFullscreenDialog} from "@/hooks/useFullscreenDialog";
-import { GetKeyAndValueByType } from "@/api/sysDict"
-import { GetFundNavByConditionAndPage, GetFundManagerAnalysisByCode, GetFundHoldingByCode, GetFundTransactionByConditionAndPage, GetFundDividendByConditionAndPage, GetFundRiskPerformanceByCode, GetFundPortfolioByConditionAndPage, AddFundNav, UpdateFundNav, DeleteFundNav, AddFundTransaction, UpdateFundTransaction, DeleteFundTransaction, AddFundDividend, UpdateFundDividend, DeleteFundDividend, AddFundRiskPerformance, UpdateFundRiskPerformance, DeleteFundRiskPerformance, AddFundPortfolio, UpdateFundPortfolio, DeleteFundPortfolio, AddFundImportData } from "@/api/fundAsset"
+import { GetKeyAndValueByType } from "@/api/system/sysDict"
+import { GetFundNavByConditionAndPage, GetFundManagerAnalysisByCode, GetFundHoldingByCode, GetFundTransactionByConditionAndPage, GetFundDividendByConditionAndPage, GetFundRiskPerformanceByCode, GetFundPortfolioByConditionAndPage, AddFundNav, UpdateFundNav, DeleteFundNav, AddFundTransaction, UpdateFundTransaction, DeleteFundTransaction, AddFundDividend, UpdateFundDividend, DeleteFundDividend, AddFundRiskPerformance, UpdateFundRiskPerformance, DeleteFundRiskPerformance, AddFundPortfolio, UpdateFundPortfolio, DeleteFundPortfolio, AddFundImportData } from "@/api/assetControlArea/fundAsset"
 
 // 在需要全屏的组件中使用 Hook
 const { isFullscreen, initFullscreen, toggleFullscreen } = useFullscreenDialog()

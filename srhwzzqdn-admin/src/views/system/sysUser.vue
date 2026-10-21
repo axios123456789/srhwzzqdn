@@ -245,16 +245,16 @@
 
 <script setup>
 import { onMounted, ref } from 'vue'
-import { GetKeyAndValueByType, GetUserLevelByPower } from '@/api/sysDict'
+import { GetKeyAndValueByType, GetUserLevelByPower } from '@/api/system/sysDict'
 import {
   allocateRoles,
   DeleteUserById,
   GetSysUserListByPage,
   SaveSysUser,
-} from '@/api/sysUser'
+} from '@/api/system/sysUser'
 import { useApp } from '@/pinia/modules/app'
 import { ElMessage, ElMessageBox } from 'element-plus'
-import { getAllRoles } from '@/api/sysRole'
+import { getAllRoles } from '@/api/system/sysRole'
 
 //-----------------------------------------------------------列表方法---------------------------------------------
 //表格数据模型

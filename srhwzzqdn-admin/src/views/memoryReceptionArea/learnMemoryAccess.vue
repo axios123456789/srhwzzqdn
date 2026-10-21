@@ -461,13 +461,13 @@
 <script setup>
 import {onMounted, ref} from "vue";
 import {getTodayTimeRange} from "@/utils/common";
-import {GetAdministrative, GetKeyAndValueByType, GetAllSysCode} from "@/api/sysDict";
+import {GetAdministrative, GetKeyAndValueByType, GetAllSysCode} from "@/api/system/sysDict";
 import {
   GetLearnMemoryByConditionAndPage,
   SaveLearnMemory,
   DeleteLearnMemoryById,
   DeleteAllLearnMemoryByIds
-} from "@/api/memoryReception";
+} from "@/api/memoryReceptionArea/memoryReception";
 import {useApp} from "@/pinia/modules/app";
 import {ElMessage, ElMessageBox} from "element-plus";
 import {useExport} from "@/components/Export/hooks/useExport";

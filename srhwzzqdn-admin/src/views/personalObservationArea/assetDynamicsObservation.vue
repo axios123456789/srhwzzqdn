@@ -200,7 +200,7 @@ import {
   GetSubTypeDistribution,
   GetClearedAssetProfit
 } from '@/api/personalObservationArea/assetDynamicsObservation'
-import { GetKeyAndValueByType } from '@/api/sysDict'
+import { GetKeyAndValueByType } from '@/api/system/sysDict'
 
 // ==================== 数据字典 ====================
 const assetStatusDict = ref([])
