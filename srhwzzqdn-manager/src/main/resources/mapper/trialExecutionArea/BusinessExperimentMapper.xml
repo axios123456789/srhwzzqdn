@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.xk.srhwzzqdn.manager.trialExecutionArea.businessExperiment.mapper.BusinessExperimentMapper">
+
+    <!-- 商业试验-理财试验-时间范围内收益亏损汇总统计（invoice_type：3理财收益/8理财亏损） -->
+    <select id="statWealthExperiment" resultType="java.util.Map">
+        select
+            ifnull(sum(case when t.invoice_type = 3 then t.amount else 0 end), 0) as `累计收益`,
+            ifnull(sum(case when t.invoice_type = 8 then t.amount else 0 end), 0) as `累计亏损`,
+            sum(case when t.invoice_type = 3 then 1 else 0 end) as `收益笔数`,
+            sum(case when t.invoice_type = 8 then 1 else 0 end) as `亏损笔数`
+        from t_asset_transaction t
+        <where>
+            t.invoice_type in (3, 8)
+            and t.invoice_owner = #{owner}
+            <if test="beginTime != null and beginTime != ''">and t.record_time &gt;= #{beginTime}</if>
+            <if test="endTime != null and endTime != ''">and t.record_time &lt;= concat(#{endTime}, ' 23:59:59')</if>
+        </where>
+    </select>
+
+    <!-- 商业试验-理财试验-时间范围内收益亏损趋势序列（跨度小于等于62天按日、否则按月） -->
+    <select id="statWealthTrend" resultType="java.util.Map">
+        select
+            (case when datediff(#{endTime}, #{beginTime}) &lt;= 62 then substr(t.record_time, 1, 10)
+                  else substr(t.record_time, 1, 7) end) as `时间`,
+            ifnull(sum(case when t.invoice_type = 3 then t.amount else 0 end), 0) as `收益`,
+            ifnull(sum(case when t.invoice_type = 8 then t.amount else 0 end), 0) as `亏损`,
+            ifnull(sum(case when t.invoice_type = 3 then t.amount else 0 end), 0) -
+            ifnull(sum(case when t.invoice_type = 8 then t.amount else 0 end), 0) as `净收益`
+        from t_asset_transaction t
+        <where>
+            t.invoice_type in (3, 8)
+            and t.invoice_owner = #{owner}
+            <if test="beginTime != null and beginTime != ''">and t.record_time &gt;= #{beginTime}</if>
+            <if test="endTime != null and endTime != ''">and t.record_time &lt;= concat(#{endTime}, ' 23:59:59')</if>
+        </where>
+        group by `时间`
+        order by `时间`
+    </select>
+
+    <!-- 商业试验-理财试验-在持资产列表（基金/股票、状态非已清仓） -->
+    <select id="selectHoldingAssets" resultType="java.util.Map">
+        select
+            l.asset_name as `资产名称`,
+            (select d.`value` from t_sys_dict d where d.type = 'asset_type' and d.`code` = l.asset_type limit 1) as `资产类型`,
+            ifnull(l.invest_amount, 0) as `投入金额`,
+            ifnull(l.amount, 0) as `当前金额`,
+            (ifnull(l.amount, 0) - ifnull(l.invest_amount, 0)) as `盈亏额`
+        from t_asset_ledger l
+        where l.asset_type in (3, 4)
+          and l.asset_status != 4
+          and l.asset_owner = #{owner}
+        order by `盈亏额` desc
+    </select>
+
+    <!-- 商业试验-理财试验-已清仓资产分组统计（清仓时amount=0、invest_amount正数=亏损/负数=盈利，清仓盈亏=amount-invest_amount，与资产聚类分析口径一致） -->
+    <select id="statClearedAssets" resultType="java.util.Map">
+        select
+            (select d.`value` from t_sys_dict d where d.type = 'asset_type' and d.`code` = l.asset_type limit 1) as `资产类型`,
+            count(*) as `清仓数量`,
+            ifnull(sum(l.amount - l.invest_amount), 0) as `清仓盈亏`
+        from t_asset_ledger l
+        where l.asset_type in (3, 4)
+          and l.asset_status = 4
+          and l.asset_owner = #{owner}
+        group by l.asset_type
+        order by l.asset_type
+    </select>
+
+    <!-- 商业试验-app软件佣金试验-时间范围内佣金汇总统计 -->
+    <select id="statCommissionExperiment" resultType="java.util.Map">
+        select
+            ifnull(sum(t.amount), 0) as `累计佣金`,
+            count(*) as `总笔数`,
+            ifnull(avg(t.amount), 0) as `平均每笔`,
+            count(distinct t.invoice_action) as `活跃app数`
+        from t_asset_transaction t
+        <where>
+            t.invoice_type = 1
+            and t.invoice_owner = #{owner}
+            <if test="beginTime != null and beginTime != ''">and t.record_time &gt;= #{beginTime}</if>
+            <if test="endTime != null and endTime != ''">and t.record_time &lt;= concat(#{endTime}, ' 23:59:59')</if>
+        </where>
+    </select>
+
+    <!-- 商业试验-app软件佣金试验-时间范围内佣金趋势序列（跨度小于等于62天按日、否则按月） -->
+    <select id="statCommissionTrend" resultType="java.util.Map">
+        select
+            (case when datediff(#{endTime}, #{beginTime}) &lt;= 62 then substr(t.record_time, 1, 10)
+                  else substr(t.record_time, 1, 7) end) as `时间`,
+            ifnull(sum(t.amount), 0) as `佣金`
+        from t_asset_transaction t
+        <where>
+            t.invoice_type = 1
+            and t.invoice_owner = #{owner}
+            <if test="beginTime != null and beginTime != ''">and t.record_time &gt;= #{beginTime}</if>
+            <if test="endTime != null and endTime != ''">and t.record_time &lt;= concat(#{endTime}, ' 23:59:59')</if>
+        </where>
+        group by `时间`
+        order by `时间`
+    </select>
+
+    <!-- 商业试验-app软件佣金试验-时间范围内app佣金提现排行（按invoice_action分组） -->
+    <select id="statCommissionAppRank" resultType="java.util.Map">
+        select
+            t.invoice_action as `app名称`,
+            count(*) as `提现笔数`,
+            ifnull(sum(t.amount), 0) as `总金额`
+        from t_asset_transaction t
+        <where>
+            t.invoice_type = 1
+            and t.invoice_owner = #{owner}
+            <if test="beginTime != null and beginTime != ''">and t.record_time &gt;= #{beginTime}</if>
+            <if test="endTime != null and endTime != ''">and t.record_time &lt;= concat(#{endTime}, ' 23:59:59')</if>
+        </where>
+        group by t.invoice_action
+        order by `总金额` desc
+    </select>
+
+    <!-- 商业试验-指定账单类型集合的最新记账时间 -->
+    <select id="selectLatestRecordTime" resultType="java.util.Map">
+        select
+            max(t.record_time) as `最新记账时间`
+        from t_asset_transaction t
+        where t.invoice_type in
+        <foreach collection="invoiceTypes" item="invoiceType" open="(" separator="," close=")">
+            #{invoiceType}
+        </foreach>
+        and t.invoice_owner = #{owner}
+    </select>
+</mapper>

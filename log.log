@@ -135836,3 +135836,363 @@ java.lang.NumberFormatException: For input string: "-"
 2026-10-21 10:19:34 Token消耗 | 输入: 26838 | 输出: 2070 | 总计: 28908
 2026-10-21 10:19:34 AI响应解析 | finish_reason=stop | 内容长度=2391 字符
 2026-10-21 10:19:34 AI调用成功 | 耗时=51049 ms | 响应长度=2391 字符
+2026-10-21 10:31:22 解析到的资产类型: [净资产, 现金占净比, 债券占净比, 股票占净比]
+2026-10-21 10:31:22 解析平均分失败，原始值：暂无数据，设置为默认值 0
+2026-10-21 10:31:22 解析分数失败，原始值：null，设置为默认值 0
+2026-10-21 10:31:22 解析分数失败，原始值：null，设置为默认值 0
+2026-10-21 10:31:22 解析分数失败，原始值：null，设置为默认值 0
+2026-10-21 10:31:22 解析分数失败，原始值：null，设置为默认值 0
+2026-10-21 10:31:22 解析分数失败，原始值：null，设置为默认值 0
+2026-10-21 10:31:22 调用AI服务 | type=anthropic | model=gpt-5.6-sol | endpoint=http://192.168.14.51:8080/v1/chat/completions | 请求体大小=205 bytes
+2026-10-21 10:31:32 Token消耗 | 输入: 4411 | 输出: 30 | 总计: 4441
+2026-10-21 10:31:32 AI响应解析 | finish_reason=stop | 内容长度=12 字符
+2026-10-21 10:31:32 AI调用成功 | 耗时=10667 ms | 响应长度=12 字符
+2026-10-21 10:31:32 调用AI服务 | type=anthropic | model=gpt-5.6-sol | endpoint=http://192.168.14.51:8080/v1/chat/completions | 请求体大小=255 bytes
+2026-10-21 10:31:46 Token消耗 | 输入: 4254 | 输出: 196 | 总计: 4450
+2026-10-21 10:31:46 AI响应解析 | finish_reason=stop | 内容长度=80 字符
+2026-10-21 10:31:46 AI调用成功 | 耗时=13119 ms | 响应长度=80 字符
+2026-10-21 10:31:46 调用AI服务 | type=anthropic | model=gpt-5.6-sol | endpoint=http://192.168.14.51:8080/v1/chat/completions | 请求体大小=193 bytes
+2026-10-21 10:32:03 Token消耗 | 输入: 4409 | 输出: 60 | 总计: 4469
+2026-10-21 10:32:03 AI响应解析 | finish_reason=stop | 内容长度=10 字符
+2026-10-21 10:32:03 AI调用成功 | 耗时=17725 ms | 响应长度=10 字符
+2026-10-21 10:32:03 调用AI服务 | type=anthropic | model=gpt-5.6-sol | endpoint=http://192.168.14.51:8080/v1/chat/completions | 请求体大小=237 bytes
+2026-10-21 10:32:20 Token消耗 | 输入: 22451 | 输出: 375 | 总计: 22826
+2026-10-21 10:32:20 AI响应解析 | finish_reason=stop | 内容长度=354 字符
+2026-10-21 10:32:20 AI调用成功 | 耗时=16797 ms | 响应长度=354 字符
+2026-10-21 10:32:20 调用AI服务 | type=anthropic | model=gpt-5.6-sol | endpoint=http://192.168.14.51:8080/v1/chat/completions | 请求体大小=217 bytes
+2026-10-21 10:32:33 Token消耗 | 输入: 4414 | 输出: 200 | 总计: 4614
+2026-10-21 10:32:33 AI响应解析 | finish_reason=stop | 内容长度=164 字符
+2026-10-21 10:32:33 AI调用成功 | 耗时=13033 ms | 响应长度=164 字符
+2026-10-21 10:32:33 调用AI服务 | type=anthropic | model=gpt-5.6-sol | endpoint=http://192.168.14.51:8080/v1/chat/completions | 请求体大小=280 bytes
+2026-10-21 10:32:59 Token消耗 | 输入: 4431 | 输出: 482 | 总计: 4913
+2026-10-21 10:32:59 AI响应解析 | finish_reason=stop | 内容长度=215 字符
+2026-10-21 10:32:59 AI调用成功 | 耗时=26218 ms | 响应长度=215 字符
+2026-10-21 10:32:59 调用AI服务 | type=anthropic | model=gpt-5.6-sol | endpoint=http://192.168.14.51:8080/v1/chat/completions | 请求体大小=277 bytes
+2026-10-21 10:33:20 Token消耗 | 输入: 4428 | 输出: 186 | 总计: 4614
+2026-10-21 10:33:20 AI响应解析 | finish_reason=stop | 内容长度=169 字符
+2026-10-21 10:33:20 AI调用成功 | 耗时=20256 ms | 响应长度=169 字符
+2026-10-21 10:33:20 调用AI服务 | type=anthropic | model=gpt-5.6-sol | endpoint=http://192.168.14.51:8080/v1/chat/completions | 请求体大小=361 bytes
+2026-10-21 10:33:50 Token消耗 | 输入: 22482 | 输出: 753 | 总计: 23235
+2026-10-21 10:33:50 AI响应解析 | finish_reason=stop | 内容长度=680 字符
+2026-10-21 10:33:50 AI调用成功 | 耗时=30048 ms | 响应长度=680 字符
+2026-10-21 10:33:50 调用AI服务 | type=anthropic | model=gpt-5.6-sol | endpoint=http://192.168.14.51:8080/v1/chat/completions | 请求体大小=340 bytes
+2026-10-21 10:34:02 Token消耗 | 输入: 4441 | 输出: 204 | 总计: 4645
+2026-10-21 10:34:02 AI响应解析 | finish_reason=stop | 内容长度=187 字符
+2026-10-21 10:34:02 AI调用成功 | 耗时=12408 ms | 响应长度=187 字符
+2026-10-21 10:34:02 调用AI服务 | type=anthropic | model=gpt-5.6-sol | endpoint=http://192.168.14.51:8080/v1/chat/completions | 请求体大小=291 bytes
+2026-10-21 10:35:02 Token消耗 | 输入: 22464 | 输出: 844 | 总计: 23308
+2026-10-21 10:35:02 AI响应解析 | finish_reason=stop | 内容长度=631 字符
+2026-10-21 10:35:02 AI调用成功 | 耗时=59671 ms | 响应长度=631 字符
+2026-10-21 10:35:02 调用AI服务 | type=anthropic | model=gpt-5.6-sol | endpoint=http://192.168.14.51:8080/v1/chat/completions | 请求体大小=469 bytes
+2026-10-21 10:35:15 Token消耗 | 输入: 4475 | 输出: 270 | 总计: 4745
+2026-10-21 10:35:15 AI响应解析 | finish_reason=stop | 内容长度=208 字符
+2026-10-21 10:35:15 AI调用成功 | 耗时=12897 ms | 响应长度=208 字符
+2026-10-21 10:35:15 调用AI服务 | type=anthropic | model=gpt-5.6-sol | endpoint=http://192.168.14.51:8080/v1/chat/completions | 请求体大小=517 bytes
+2026-10-21 10:36:40 Token消耗 | 输入: 4484 | 输出: 1902 | 总计: 6386
+2026-10-21 10:36:40 AI响应解析 | finish_reason=stop | 内容长度=311 字符
+2026-10-21 10:36:40 AI调用成功 | 耗时=84868 ms | 响应长度=311 字符
+2026-10-21 10:36:40 调用AI服务 | type=anthropic | model=gpt-5.6-sol | endpoint=http://192.168.14.51:8080/v1/chat/completions | 请求体大小=361 bytes
+2026-10-21 10:37:40 Token消耗 | 输入: 4446 | 输出: 1217 | 总计: 5663
+2026-10-21 10:37:40 AI响应解析 | finish_reason=stop | 内容长度=217 字符
+2026-10-21 10:37:40 AI调用成功 | 耗时=60052 ms | 响应长度=217 字符
+2026-10-21 10:39:34 解析到的资产类型: [净资产, 现金占净比, 债券占净比, 股票占净比]
+2026-10-21 10:39:34 解析平均分失败，原始值：暂无数据，设置为默认值 0
+2026-10-21 10:39:34 解析分数失败，原始值：null，设置为默认值 0
+2026-10-21 10:39:34 解析分数失败，原始值：null，设置为默认值 0
+2026-10-21 10:39:34 解析分数失败，原始值：null，设置为默认值 0
+2026-10-21 10:39:34 解析分数失败，原始值：null，设置为默认值 0
+2026-10-21 10:39:34 解析分数失败，原始值：null，设置为默认值 0
+2026-10-21 10:39:34 基金024208新增净值数据336条
+2026-10-21 10:39:34 基金024208可变数据更新成功
+2026-10-21 10:39:34 基金024208基金经理可变数据更新成功
+2026-10-21 10:47:55 接口配置缓存已加载,共37条
+2026-10-21 10:47:55 接口配置缓存已加载,共37条
+2026-10-21 10:47:55 接口配置缓存已加载,共37条
+2026-10-21 10:47:55 接口配置缓存已加载,共37条
+2026-10-21 10:47:55 接口配置缓存已加载,共37条
+2026-10-21 10:47:55 接口配置缓存已加载,共37条
+2026-10-21 10:47:55 接口配置缓存已加载,共37条
+2026-10-21 11:00:43 接口配置缓存已加载,共37条
+2026-10-21 11:00:43 接口配置缓存已加载,共37条
+2026-10-21 11:00:43 接口配置缓存已加载,共37条
+2026-10-21 11:00:43 接口配置缓存已加载,共37条
+2026-10-21 11:00:43 接口配置缓存已加载,共37条
+2026-10-21 11:00:43 接口配置缓存已加载,共37条
+2026-10-21 11:12:00 接口配置缓存已加载,共37条
+2026-10-21 11:12:00 接口配置缓存已加载,共37条
+2026-10-21 11:12:00 接口配置缓存已加载,共37条
+2026-10-21 11:12:00 接口配置缓存已加载,共37条
+2026-10-21 11:12:00 接口配置缓存已加载,共37条
+2026-10-21 11:12:00 接口配置缓存已加载,共37条
+2026-10-21 11:39:11 接口配置缓存已加载,共37条
+2026-10-21 11:39:11 接口配置缓存已加载,共37条
+2026-10-21 11:39:11 接口配置缓存已加载,共37条
+2026-10-21 11:39:11 接口配置缓存已加载,共37条
+2026-10-21 11:39:11 接口配置缓存已加载,共37条
+2026-10-21 11:39:11 接口配置缓存已加载,共37条
+2026-10-21 11:39:11 接口配置缓存已加载,共37条
+2026-10-21 14:01:12 HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h58m44s213ms241µs100ns).
+2026-10-21 14:02:28 接口配置缓存已加载,共37条
+2026-10-21 14:02:28 接口配置缓存已加载,共37条
+2026-10-21 14:02:28 接口配置缓存已加载,共37条
+2026-10-21 14:02:28 接口配置缓存已加载,共37条
+2026-10-21 14:02:28 接口配置缓存已加载,共37条
+2026-10-21 14:02:28 接口配置缓存已加载,共37条
+2026-10-21 14:02:28 接口配置缓存已加载,共37条
+2026-10-21 14:12:38 接口配置缓存已加载,共37条
+2026-10-21 14:12:38 接口配置缓存已加载,共37条
+2026-10-21 14:12:38 接口配置缓存已加载,共37条
+2026-10-21 14:12:38 接口配置缓存已加载,共37条
+2026-10-21 14:12:38 接口配置缓存已加载,共37条
+2026-10-21 14:33:56 HikariPool-1 - Shutdown initiated...
+2026-10-21 14:33:56 HikariPool-1 - Shutdown completed.
+2026-10-21 14:34:23 Starting ManagerApplication using Java 17.0.17 with PID 3416 (D:\personLearn\learnJava\personProject\srhwzzqdn\srhwzzqdn-manager\target\classes started by 20183 in D:\personLearn\learnJava\personProject\srhwzzqdn)
+2026-10-21 14:34:23 Running with Spring Boot v3.0.5, Spring v6.0.7
+2026-10-21 14:34:23 The following 1 profile is active: "dev"
+2026-10-21 14:34:24 Multiple Spring Data modules found, entering strict repository configuration mode
+2026-10-21 14:34:24 Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-10-21 14:34:24 Finished Spring Data repository scanning in 20 ms. Found 0 Redis repository interfaces.
+2026-10-21 14:34:25 Tomcat initialized with port(s): 8400 (http)
+2026-10-21 14:34:25 Initializing ProtocolHandler ["http-nio-8400"]
+2026-10-21 14:34:25 Starting service [Tomcat]
+2026-10-21 14:34:25 Starting Servlet engine: [Apache Tomcat/10.1.7]
+2026-10-21 14:34:25 Initializing Spring embedded WebApplicationContext
+2026-10-21 14:34:25 Root WebApplicationContext: initialization completed in 2214 ms
+2026-10-21 14:34:28 Starting ProtocolHandler ["http-nio-8400"]
+2026-10-21 14:34:28 Tomcat started on port(s): 8400 (http) with context path ''
+2026-10-21 14:34:28 Started ManagerApplication in 5.815 seconds (process running for 7.342)
+2026-10-21 14:34:59 Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-10-21 14:34:59 Initializing Servlet 'dispatcherServlet'
+2026-10-21 14:34:59 Completed initialization in 3 ms
+2026-10-21 14:35:01 HikariPool-1 - Starting...
+2026-10-21 14:35:01 HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7cbcd27f
+2026-10-21 14:35:01 HikariPool-1 - Start completed.
+2026-10-21 14:35:12 接口配置缓存已加载,共37条
+2026-10-21 14:35:12 接口配置缓存已加载,共37条
+2026-10-21 15:02:09 接口配置缓存已加载,共37条
+2026-10-21 15:02:09 接口配置缓存已加载,共37条
+2026-10-21 15:02:09 接口配置缓存已加载,共37条
+2026-10-21 15:02:09 接口配置缓存已加载,共37条
+2026-10-21 15:02:09 接口配置缓存已加载,共37条
+2026-10-21 15:02:09 接口配置缓存已加载,共37条
+2026-10-21 15:02:18 调用AI服务 | type=anthropic | model=gpt-5.6-sol | endpoint=http://192.168.14.51:8080/v1/chat/completions | 请求体大小=30610 bytes
+2026-10-21 15:03:29 Token消耗 | 输入: 13592 | 输出: 919 | 总计: 14511
+2026-10-21 15:03:29 AI响应解析 | finish_reason=stop | 内容长度=1029 字符
+2026-10-21 15:03:29 AI调用成功 | 耗时=70810 ms | 响应长度=1029 字符
+2026-10-21 15:03:29 市场分析已落库 marketDate=2026-10-21 情绪=33 主线=概念主线：通信技术、5G概念、科技风格；行业主线：电子、数字芯片设计、元件
+2026-10-21 15:03:54 短线选股数据采集 | 涨停池=50 炸板池=19 快照候选=70 K线成功=87/87 | 耗时=3450ms
+2026-10-21 15:03:54 候选判定 code=601999 K线60根 lowDepth=42.86 volShrink=1.23 ztCount60=4 recentZt=0 gain5=6.7 gain20=12.07 maOk=true → qianfu=false qushi=true
+2026-10-21 15:03:54 候选判定 code=002565 K线60根 lowDepth=14.75 volShrink=0.75 ztCount60=2 recentZt=0 gain5=-0.47 gain20=-1.74 maOk=false → qianfu=true qushi=false
+2026-10-21 15:03:54 候选判定 code=603138 K线60根 lowDepth=36.59 volShrink=0.67 ztCount60=3 recentZt=0 gain5=12.84 gain20=3.57 maOk=false → qianfu=false qushi=true
+2026-10-21 15:03:54 候选判定 code=600802 K线60根 lowDepth=85.26 volShrink=1.09 ztCount60=8 recentZt=0 gain5=5.07 gain20=22.22 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=002076 K线60根 lowDepth=37.64 volShrink=2.37 ztCount60=3 recentZt=0 gain5=20.69 gain20=20.1 maOk=false → qianfu=false qushi=true
+2026-10-21 15:03:54 候选判定 code=001216 K线60根 lowDepth=94.59 volShrink=1.22 ztCount60=9 recentZt=0 gain5=5.04 gain20=53.38 maOk=false → qianfu=false qushi=true
+2026-10-21 15:03:54 候选判定 code=603330 K线60根 lowDepth=71.02 volShrink=1.31 ztCount60=9 recentZt=0 gain5=15.58 gain20=12.11 maOk=false → qianfu=false qushi=true
+2026-10-21 15:03:54 候选判定 code=003006 K线60根 lowDepth=77.48 volShrink=1.04 ztCount60=0 recentZt=null gain5=-0.17 gain20=25.74 maOk=true → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=002639 K线60根 lowDepth=38.38 volShrink=1.38 ztCount60=3 recentZt=0 gain5=-0.13 gain20=17.22 maOk=true → qianfu=false qushi=true
+2026-10-21 15:03:54 候选判定 code=600252 K线60根 lowDepth=13.88 volShrink=2.21 ztCount60=2 recentZt=0 gain5=-4.03 gain20=9.17 maOk=true → qianfu=false qushi=true
+2026-10-21 15:03:54 候选判定 code=002112 K线60根 lowDepth=12.73 volShrink=1.27 ztCount60=4 recentZt=0 gain5=7.85 gain20=0.35 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=601566 K线60根 lowDepth=38.38 volShrink=1.09 ztCount60=4 recentZt=0 gain5=0.0 gain20=16.89 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=600838 K线60根 lowDepth=40.06 volShrink=1.08 ztCount60=3 recentZt=0 gain5=8.6 gain20=17.14 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=002929 K线60根 lowDepth=40.0 volShrink=1.75 ztCount60=5 recentZt=0 gain5=32.0 gain20=15.09 maOk=false → qianfu=false qushi=true
+2026-10-21 15:03:54 候选判定 code=001201 K线60根 lowDepth=46.83 volShrink=0.92 ztCount60=3 recentZt=0 gain5=12.95 gain20=13.35 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=002696 K线60根 lowDepth=126.24 volShrink=2.22 ztCount60=9 recentZt=0 gain5=7.9 gain20=62.35 maOk=true → qianfu=false qushi=true
+2026-10-21 15:03:54 候选判定 code=605388 K线60根 lowDepth=58.44 volShrink=1.12 ztCount60=5 recentZt=0 gain5=8.44 gain20=26.64 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=002792 K线60根 lowDepth=43.2 volShrink=1.01 ztCount60=7 recentZt=0 gain5=21.19 gain20=8.93 maOk=false → qianfu=false qushi=true
+2026-10-21 15:03:54 候选判定 code=600319 K线60根 lowDepth=34.94 volShrink=2.6 ztCount60=1 recentZt=3 gain5=3.7 gain20=10.16 maOk=true → qianfu=false qushi=true
+2026-10-21 15:03:54 候选判定 code=000518 K线60根 lowDepth=14.15 volShrink=1.15 ztCount60=1 recentZt=0 gain5=4.91 gain20=-4.22 maOk=false → qianfu=true qushi=false
+2026-10-21 15:03:54 候选判定 code=603629 K线60根 lowDepth=14.45 volShrink=0.98 ztCount60=5 recentZt=0 gain5=2.64 gain20=-14.94 maOk=false → qianfu=true qushi=false
+2026-10-21 15:03:54 候选判定 code=002355 K线60根 lowDepth=21.89 volShrink=1.67 ztCount60=1 recentZt=null gain5=8.17 gain20=5.6 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=600202 K线60根 lowDepth=33.89 volShrink=2.58 ztCount60=3 recentZt=0 gain5=-9.43 gain20=16.04 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=603351 K线60根 lowDepth=23.89 volShrink=1.32 ztCount60=0 recentZt=null gain5=6.67 gain20=10.58 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=000592 K线60根 lowDepth=35.15 volShrink=0.8 ztCount60=4 recentZt=null gain5=-2.57 gain20=-9.22 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=301153 K线60根 lowDepth=19.67 volShrink=1.47 ztCount60=0 recentZt=null gain5=5.3 gain20=9.05 maOk=true → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=002238 K线60根 lowDepth=40.93 volShrink=0.87 ztCount60=4 recentZt=0 gain5=2.01 gain20=22.15 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=002369 K线60根 lowDepth=13.18 volShrink=1.06 ztCount60=1 recentZt=null gain5=2.76 gain20=-1.06 maOk=false → qianfu=true qushi=false
+2026-10-21 15:03:54 候选判定 code=002086 K线60根 lowDepth=43.11 volShrink=1.89 ztCount60=1 recentZt=0 gain5=12.21 gain20=21.32 maOk=true → qianfu=false qushi=true
+2026-10-21 15:03:54 候选判定 code=002154 K线60根 lowDepth=5.32 volShrink=1.01 ztCount60=0 recentZt=null gain5=0.0 gain20=-4.57 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=000788 K线60根 lowDepth=19.59 volShrink=1.33 ztCount60=1 recentZt=0 gain5=6.55 gain20=10.98 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=002357 K线60根 lowDepth=42.95 volShrink=1.49 ztCount60=2 recentZt=null gain5=5.96 gain20=-1.79 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=002181 K线60根 lowDepth=47.55 volShrink=0.96 ztCount60=4 recentZt=0 gain5=8.26 gain20=22.15 maOk=true → qianfu=false qushi=true
+2026-10-21 15:03:54 候选判定 code=300232 K线60根 lowDepth=18.7 volShrink=1.5 ztCount60=0 recentZt=null gain5=6.6 gain20=7.01 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=603368 K线60根 lowDepth=12.43 volShrink=2.0 ztCount60=0 recentZt=null gain5=7.96 gain20=10.37 maOk=true → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=301218 K线60根 lowDepth=96.24 volShrink=1.06 ztCount60=5 recentZt=null gain5=-0.09 gain20=56.7 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=603375 K线60根 lowDepth=36.44 volShrink=0.63 ztCount60=4 recentZt=null gain5=6.77 gain20=-8.05 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=603696 K线60根 lowDepth=47.1 volShrink=0.81 ztCount60=7 recentZt=0 gain5=12.06 gain20=11.06 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=603222 K线60根 lowDepth=17.55 volShrink=0.58 ztCount60=3 recentZt=null gain5=2.0 gain20=6.38 maOk=false → qianfu=true qushi=false
+2026-10-21 15:03:54 候选判定 code=300120 K线60根 lowDepth=43.22 volShrink=1.24 ztCount60=1 recentZt=null gain5=17.93 gain20=23.02 maOk=true → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=600666 K线60根 lowDepth=4.35 volShrink=0.59 ztCount60=1 recentZt=null gain5=0.65 gain20=-14.05 maOk=false → qianfu=true qushi=false
+2026-10-21 15:03:54 候选判定 code=601700 K线60根 lowDepth=33.41 volShrink=0.65 ztCount60=11 recentZt=null gain5=-2.49 gain20=-3.93 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=603721 K线60根 lowDepth=44.78 volShrink=1.18 ztCount60=5 recentZt=0 gain5=3.22 gain20=13.89 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=002777 K线60根 lowDepth=23.51 volShrink=2.59 ztCount60=0 recentZt=null gain5=11.88 gain20=16.0 maOk=true → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=688667 K线60根 lowDepth=30.72 volShrink=0.87 ztCount60=1 recentZt=0 gain5=5.04 gain20=7.89 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=002841 K线60根 lowDepth=14.76 volShrink=1.09 ztCount60=0 recentZt=null gain5=7.36 gain20=0.26 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=603373 K线60根 lowDepth=37.46 volShrink=0.72 ztCount60=2 recentZt=null gain5=-8.22 gain20=9.34 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=002811 K线60根 lowDepth=172.99 volShrink=1.19 ztCount60=5 recentZt=0 gain5=16.71 gain20=74.57 maOk=true → qianfu=false qushi=true
+2026-10-21 15:03:54 候选判定 code=300493 K线60根 lowDepth=17.87 volShrink=1.23 ztCount60=0 recentZt=null gain5=9.28 gain20=4.39 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=688025 K线60根 lowDepth=40.75 volShrink=0.92 ztCount60=3 recentZt=null gain5=-10.4 gain20=-11.74 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=002225 K线60根 lowDepth=5.02 volShrink=0.98 ztCount60=0 recentZt=null gain5=0.3 gain20=-4.56 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=001228 K线60根 lowDepth=38.0 volShrink=0.79 ztCount60=0 recentZt=null gain5=-1.65 gain20=7.23 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=002940 K线60根 lowDepth=23.8 volShrink=1.68 ztCount60=2 recentZt=1 gain5=19.66 gain20=11.71 maOk=false → qianfu=false qushi=true
+2026-10-21 15:03:54 候选判定 code=301321 K线60根 lowDepth=40.58 volShrink=0.85 ztCount60=1 recentZt=null gain5=-4.01 gain20=-12.13 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=603999 K线60根 lowDepth=48.21 volShrink=1.55 ztCount60=5 recentZt=0 gain5=7.79 gain20=19.14 maOk=true → qianfu=false qushi=true
+2026-10-21 15:03:54 候选判定 code=688090 K线60根 lowDepth=31.16 volShrink=0.87 ztCount60=3 recentZt=null gain5=-10.19 gain20=-25.48 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=603186 K线60根 lowDepth=107.24 volShrink=0.79 ztCount60=8 recentZt=null gain5=0.33 gain20=-19.43 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=603507 K线60根 lowDepth=8.17 volShrink=0.48 ztCount60=1 recentZt=null gain5=-9.6 gain20=-0.75 maOk=false → qianfu=true qushi=false
+2026-10-21 15:03:54 候选判定 code=300606 K线60根 lowDepth=10.12 volShrink=0.69 ztCount60=2 recentZt=null gain5=-0.54 gain20=-10.51 maOk=false → qianfu=true qushi=false
+2026-10-21 15:03:54 候选判定 code=002587 K线60根 lowDepth=12.12 volShrink=1.54 ztCount60=1 recentZt=null gain5=1.83 gain20=9.47 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=603037 K线60根 lowDepth=23.73 volShrink=1.12 ztCount60=0 recentZt=null gain5=10.89 gain20=10.32 maOk=true → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=300467 K线60根 lowDepth=12.68 volShrink=1.28 ztCount60=0 recentZt=null gain5=0.63 gain20=-4.02 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=301033 K线60根 lowDepth=6.93 volShrink=0.92 ztCount60=0 recentZt=null gain5=1.1 gain20=-3.32 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=300354 K线60根 lowDepth=27.05 volShrink=2.09 ztCount60=1 recentZt=1 gain5=19.71 gain20=16.15 maOk=false → qianfu=false qushi=true
+2026-10-21 15:03:54 候选判定 code=600503 K线60根 lowDepth=17.37 volShrink=0.5 ztCount60=3 recentZt=null gain5=-4.29 gain20=6.7 maOk=false → qianfu=true qushi=false
+2026-10-21 15:03:54 候选判定 code=301068 K线60根 lowDepth=6.67 volShrink=0.89 ztCount60=1 recentZt=null gain5=0.21 gain20=-2.3 maOk=false → qianfu=true qushi=false
+2026-10-21 15:03:54 候选判定 code=002368 K线60根 lowDepth=28.12 volShrink=2.1 ztCount60=2 recentZt=0 gain5=21.54 gain20=8.91 maOk=false → qianfu=false qushi=true
+2026-10-21 15:03:54 候选判定 code=688205 K线60根 lowDepth=46.77 volShrink=0.74 ztCount60=3 recentZt=null gain5=-9.61 gain20=-25.94 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=300494 K线60根 lowDepth=15.63 volShrink=1.78 ztCount60=0 recentZt=null gain5=-1.69 gain20=10.37 maOk=true → qianfu=false qushi=false
+2026-10-21 15:03:54 候选判定 code=002420 K线60根 lowDepth=25.26 volShrink=1.48 ztCount60=0 recentZt=null gain5=3.12 gain20=2.06 maOk=false → qianfu=false qushi=false
+2026-10-21 15:03:54 候选归类统计 总70只 K线缺失0只 K线不足25根0只 低位潜伏10只 趋势延续18只
+2026-10-21 15:23:21 HikariPool-1 - Shutdown initiated...
+2026-10-21 15:23:21 HikariPool-1 - Shutdown completed.
+2026-10-21 15:23:34 Starting ManagerApplication using Java 17.0.17 with PID 28104 (D:\personLearn\learnJava\personProject\srhwzzqdn\srhwzzqdn-manager\target\classes started by 20183 in D:\personLearn\learnJava\personProject\srhwzzqdn)
+2026-10-21 15:23:34 Running with Spring Boot v3.0.5, Spring v6.0.7
+2026-10-21 15:23:34 The following 1 profile is active: "dev"
+2026-10-21 15:23:35 Multiple Spring Data modules found, entering strict repository configuration mode
+2026-10-21 15:23:35 Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-10-21 15:23:35 Finished Spring Data repository scanning in 19 ms. Found 0 Redis repository interfaces.
+2026-10-21 15:23:35 Tomcat initialized with port(s): 8400 (http)
+2026-10-21 15:23:35 Initializing ProtocolHandler ["http-nio-8400"]
+2026-10-21 15:23:35 Starting service [Tomcat]
+2026-10-21 15:23:35 Starting Servlet engine: [Apache Tomcat/10.1.7]
+2026-10-21 15:23:36 Initializing Spring embedded WebApplicationContext
+2026-10-21 15:23:36 Root WebApplicationContext: initialization completed in 1847 ms
+2026-10-21 15:23:38 Starting ProtocolHandler ["http-nio-8400"]
+2026-10-21 15:23:38 Tomcat started on port(s): 8400 (http) with context path ''
+2026-10-21 15:23:38 Started ManagerApplication in 5.321 seconds (process running for 6.295)
+2026-10-21 15:23:52 Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-10-21 15:23:52 Initializing Servlet 'dispatcherServlet'
+2026-10-21 15:23:52 Completed initialization in 4 ms
+2026-10-21 15:23:53 HikariPool-1 - Starting...
+2026-10-21 15:23:53 HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3482510c
+2026-10-21 15:23:53 HikariPool-1 - Start completed.
+2026-10-21 15:23:54 接口配置缓存已加载,共37条
+2026-10-21 15:23:54 接口配置缓存已加载,共37条
+2026-10-21 18:33:07 HikariPool-1 - Shutdown initiated...
+2026-10-21 18:33:07 HikariPool-1 - Shutdown completed.
+2026-10-21 18:56:10 Starting ManagerApplication using Java 17.0.17 with PID 25204 (D:\personLearn\learnJava\personProject\srhwzzqdn\srhwzzqdn-manager\target\classes started by 20183 in D:\personLearn\learnJava\personProject\srhwzzqdn)
+2026-10-21 18:56:10 Running with Spring Boot v3.0.5, Spring v6.0.7
+2026-10-21 18:56:10 The following 1 profile is active: "dev"
+2026-10-21 18:56:11 Multiple Spring Data modules found, entering strict repository configuration mode
+2026-10-21 18:56:11 Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-10-21 18:56:11 Finished Spring Data repository scanning in 21 ms. Found 0 Redis repository interfaces.
+2026-10-21 18:56:12 Tomcat initialized with port(s): 8400 (http)
+2026-10-21 18:56:12 Initializing ProtocolHandler ["http-nio-8400"]
+2026-10-21 18:56:12 Starting service [Tomcat]
+2026-10-21 18:56:12 Starting Servlet engine: [Apache Tomcat/10.1.7]
+2026-10-21 18:56:12 Initializing Spring embedded WebApplicationContext
+2026-10-21 18:56:12 Root WebApplicationContext: initialization completed in 2284 ms
+2026-10-21 18:56:15 Starting ProtocolHandler ["http-nio-8400"]
+2026-10-21 18:56:15 Tomcat started on port(s): 8400 (http) with context path ''
+2026-10-21 18:56:15 Started ManagerApplication in 5.838 seconds (process running for 8.118)
+2026-10-21 18:57:03 Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-10-21 18:57:03 Initializing Servlet 'dispatcherServlet'
+2026-10-21 18:57:03 Completed initialization in 0 ms
+2026-10-21 18:57:09 HikariPool-1 - Starting...
+2026-10-21 18:57:09 HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@611dfc7c
+2026-10-21 18:57:09 HikariPool-1 - Start completed.
+2026-10-21 21:17:43 接口配置缓存已加载,共37条
+2026-10-21 21:17:44 解析涨跌家数统计失败
+java.lang.NumberFormatException: For input string: "-"
+	at java.base/jdk.internal.math.FloatingDecimal.readJavaFormatString(FloatingDecimal.java:2054)
+	at java.base/jdk.internal.math.FloatingDecimal.parseDouble(FloatingDecimal.java:110)
+	at java.base/java.lang.Double.parseDouble(Double.java:651)
+	at com.xk.srhwzzqdn.manager.util.StockQuoteUtil.fetchRiseFallCountRealtime(StockQuoteUtil.java:679)
+	at com.xk.srhwzzqdn.manager.util.StockQuoteUtil.getMarketOverviewByDate(StockQuoteUtil.java:756)
+	at com.xk.srhwzzqdn.manager.trialExecutionArea.controller.DailyReviewController.fetchRealtimeMarketData(DailyReviewController.java:202)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:207)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:152)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:884)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:797)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1081)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:974)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1011)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:537)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:631)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:205)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:174)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:149)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:493)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:390)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:894)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1741)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:61)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-10-21 21:21:37 调用AI服务 | type=anthropic | model=gpt-5.6-sol | endpoint=http://192.168.14.51:8080/v1/chat/completions | 请求体大小=1374 bytes
+2026-10-21 21:22:07 Token消耗 | 输入: 4714 | 输出: 341 | 总计: 5055
+2026-10-21 21:22:07 AI响应解析 | finish_reason=stop | 内容长度=370 字符
+2026-10-21 21:22:07 AI调用成功 | 耗时=29689 ms | 响应长度=370 字符
+2026-10-21 21:22:23 调用AI服务 | type=anthropic | model=gpt-5.6-sol | endpoint=http://192.168.14.51:8080/v1/chat/completions | 请求体大小=1457 bytes
+2026-10-21 21:22:38 Token消耗 | 输入: 4775 | 输出: 294 | 总计: 5069
+2026-10-21 21:22:38 AI响应解析 | finish_reason=stop | 内容长度=405 字符
+2026-10-21 21:22:38 AI调用成功 | 耗时=14151 ms | 响应长度=405 字符
+2026-10-21 21:46:22 Reconnecting, last destination was /127.0.0.1:6379
+2026-10-21 21:46:22 Cannot reconnect to [127.0.0.1/<unresolved>:6379]: Connection closed prematurely
+io.lettuce.core.RedisConnectionException: Connection closed prematurely
+	at io.lettuce.core.protocol.RedisHandshakeHandler.channelInactive(RedisHandshakeHandler.java:91)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:305)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:281)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelInactive(AbstractChannelHandlerContext.java:274)
+	at io.netty.channel.ChannelInboundHandlerAdapter.channelInactive(ChannelInboundHandlerAdapter.java:81)
+	at io.lettuce.core.ChannelGroupListener.channelInactive(ChannelGroupListener.java:69)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:305)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:281)
+	at io.netty.channel.AbstractChannelHandlerContext.fireChannelInactive(AbstractChannelHandlerContext.java:274)
+	at io.netty.channel.DefaultChannelPipeline$HeadContext.channelInactive(DefaultChannelPipeline.java:1405)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:301)
+	at io.netty.channel.AbstractChannelHandlerContext.invokeChannelInactive(AbstractChannelHandlerContext.java:281)
+	at io.netty.channel.DefaultChannelPipeline.fireChannelInactive(DefaultChannelPipeline.java:901)
+	at io.netty.channel.AbstractChannel$AbstractUnsafe$7.run(AbstractChannel.java:813)
+	at io.netty.util.concurrent.AbstractEventExecutor.runTask$$$capture(AbstractEventExecutor.java:174)
+	at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java)
+	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute$$$capture(AbstractEventExecutor.java:167)
+	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java)
+	at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:470)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:566)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+2026-10-21 21:46:27 HikariPool-1 - Shutdown initiated...
+2026-10-21 21:46:27 HikariPool-1 - Shutdown completed.
