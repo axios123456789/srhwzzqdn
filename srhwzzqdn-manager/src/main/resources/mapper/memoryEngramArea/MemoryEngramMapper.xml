@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.xk.srhwzzqdn.manager.memoryEngramArea.mapper.MemoryEngramMapper">
+
+    <!--  6类记忆总量与总时长（全部为只读聚合，表结构与接受区完全一致）  -->
+    <select id="getEngramTypeStats"
+            resultType="com.xk.srhwzzqdn.model.vo.memoryEngramArea.EngramTypeStatVo">
+        select 'row' as memoryType, count(*) as cnt, 0 as totalDuration
+        from t_row_memory
+        union all
+        select 'work', count(*), ifnull(round(sum(work_duration), 1), 0)
+        from t_work_memory
+        union all
+        select 'life', count(*), ifnull(round(sum(timestampdiff(minute, begin_time, end_time)) / 60, 1), 0)
+        from t_life_memory
+        union all
+        select 'fun', count(*), ifnull(round(sum(fun_duration), 1), 0)
+        from t_fun_memory
+        union all
+        select 'learn', count(*), ifnull(round(sum(learn_duration), 1), 0)
+        from t_learn_memory
+        union all
+        select 'communicate', count(*), ifnull(round(sum(communicate_duration), 1), 0)
+        from t_communicate_memory
+    </select>
+
+    <!--  已联想衍生的原始记忆条数（衍生记忆通过row_memory_no回链原始记忆）。
+          注意：row_memory_no 无索引，EXISTS/IN 相关子查询会退化为逐行探测（实测 11.7s），
+          必须先物化去重再 JOIN（实测 0.02s），两者结果一致  -->
+    <select id="getLinkedRowMemoryCount" resultType="java.lang.Integer">
+        select count(*)
+        from (
+            select r.memory_no x
+            from t_row_memory r
+            inner join (
+                select row_memory_no x from t_work_memory where row_memory_no is not null
+                union
+                select row_memory_no from t_life_memory where row_memory_no is not null
+                union
+                select row_memory_no from t_fun_memory where row_memory_no is not null
+                union
+                select row_memory_no from t_learn_memory where row_memory_no is not null
+                union
+                select row_memory_no from t_communicate_memory where row_memory_no is not null
+            ) d on r.memory_no = d.x
+        ) t
+    </select>
+
+    <!--  交际记忆按日趋势（时间段，缺数日期由前端补零）  -->
+    <select id="getCommunicateTrend"
+            resultType="com.xk.srhwzzqdn.model.vo.memoryEngramArea.EngramTrendVo">
+        select date_format(begin_time, '%Y-%m-%d') as statDate, count(*) as cnt
+        from t_communicate_memory
+        <where>
+            <if test="beginTime != null and beginTime != ''">
+                and begin_time &gt;= #{beginTime}
+            </if>
+            <if test="endTime != null and endTime != ''">
+                and begin_time &lt; date_add(#{endTime}, interval 1 day)
+            </if>
+        </where>
+        group by statDate
+        order by statDate
+    </select>
+
+    <!--  交际人排行TOP N（时间段）  -->
+    <select id="getCommunicatorTop"
+            resultType="com.xk.srhwzzqdn.model.vo.memoryEngramArea.CommunicatorTopVo">
+        select ifnull(communicator, '未填写') as communicator,
+               count(*) as cnt,
+               ifnull(round(sum(communicate_duration), 1), 0) as totalDuration
+        from t_communicate_memory
+        <where>
+            <if test="beginTime != null and beginTime != ''">
+                and begin_time &gt;= #{beginTime}
+            </if>
+            <if test="endTime != null and endTime != ''">
+                and begin_time &lt; date_add(#{endTime}, interval 1 day)
+            </if>
+        </where>
+        group by ifnull(communicator, '未填写')
+        order by cnt desc
+        limit #{limit}
+    </select>
+
+    <!--  交际类型分布（communicate_type为逗号分隔多值，FIND_IN_SET展开计数，时间段）  -->
+    <select id="getCommunicateTypeDist"
+            resultType="com.xk.srhwzzqdn.model.vo.memoryEngramArea.EngramCountVo">
+        select d.code, count(*) as cnt
+        from t_sys_dict d
+        join t_communicate_memory t on find_in_set(d.code, t.communicate_type)
+        <where>
+            d.type = 't_communicate_memory_type'
+            and d.is_deleted = 0
+            <if test="beginTime != null and beginTime != ''">
+                and t.begin_time &gt;= #{beginTime}
+            </if>
+            <if test="endTime != null and endTime != ''">
+                and t.begin_time &lt; date_add(#{endTime}, interval 1 day)
+            </if>
+        </where>
+        group by d.code
+        order by cnt desc
+    </select>
+
+    <!--  交际人关系分布（时间段）  -->
+    <select id="getCommunicateRelationDist"
+            resultType="com.xk.srhwzzqdn.model.vo.memoryEngramArea.EngramCountVo">
+        select ifnull(communicator_relation, 0) as code, count(*) as cnt
+        from t_communicate_memory
+        <where>
+            <if test="beginTime != null and beginTime != ''">
+                and begin_time &gt;= #{beginTime}
+            </if>
+            <if test="endTime != null and endTime != ''">
+                and begin_time &lt; date_add(#{endTime}, interval 1 day)
+            </if>
+        </where>
+        group by ifnull(communicator_relation, 0)
+        order by cnt desc
+    </select>
+
+    <!--  交际方式分布（时间段）  -->
+    <select id="getCommunicateWayDist"
+            resultType="com.xk.srhwzzqdn.model.vo.memoryEngramArea.EngramCountVo">
+        select ifnull(communicate_way, 0) as code, count(*) as cnt
+        from t_communicate_memory
+        <where>
+            <if test="beginTime != null and beginTime != ''">
+                and begin_time &gt;= #{beginTime}
+            </if>
+            <if test="endTime != null and endTime != ''">
+                and begin_time &lt; date_add(#{endTime}, interval 1 day)
+            </if>
+        </where>
+        group by ifnull(communicate_way, 0)
+        order by cnt desc
+    </select>
+
+    <!--  交际摘要指标（时间段）  -->
+    <select id="getCommunicateSummary"
+            resultType="com.xk.srhwzzqdn.model.vo.memoryEngramArea.CommunicateSummaryVo">
+        select count(*) as cnt,
+               ifnull(round(sum(communicate_duration), 1), 0) as totalDuration,
+               ifnull(round(ifnull(sum(communicate_duration), 0) / greatest(count(*), 1), 2), 0) as avgDuration,
+               (select count(distinct communicator) from t_communicate_memory
+                 where communicator is not null and communicator != ''
+                   and begin_time &gt;= #{beginTime}
+                   and begin_time &lt; date_add(#{endTime}, interval 1 day)
+               ) as communicatorCount
+        from t_communicate_memory
+        where begin_time &gt;= #{beginTime}
+          and begin_time &lt; date_add(#{endTime}, interval 1 day)
+    </select>
+</mapper>

@@ -87,6 +87,7 @@ com\xk\srhwzzqdn\manager\trialExecutionArea\mapper\PredictionSimulateMapper.clas
 com\xk\srhwzzqdn\manager\memoryReceptionArea\mapper\CommunicateMemoryAccessMapper.class
 com\xk\srhwzzqdn\manager\memoryReceptionArea\service\RowMemoryAccessService.class
 com\xk\srhwzzqdn\manager\assetControlArea\mapper\MarketAnalysisMapper.class
+com\xk\srhwzzqdn\manager\memoryEngramArea\mapper\MemoryEngramMapper.class
 com\xk\srhwzzqdn\manager\memoryReceptionArea\mapper\LifeMemoryAccessMapper.class
 com\xk\srhwzzqdn\manager\personalObservationArea\service\AssetDynamicsObservationService.class
 com\xk\srhwzzqdn\manager\assetControlArea\util\FundDataParser$AssetAllocation.class
@@ -111,6 +112,7 @@ com\xk\srhwzzqdn\manager\assetControlArea\service\impl\StockAssetServiceImpl$Tec
 com\xk\srhwzzqdn\manager\assetControlArea\mapper\AssetLedgerMapper.class
 com\xk\srhwzzqdn\manager\system\service\MapperConfigurationService.class
 com\xk\srhwzzqdn\manager\assetControlArea\service\impl\StockAssetServiceImpl$IndustryStat.class
+com\xk\srhwzzqdn\manager\memoryEngramArea\service\MemoryEngramService.class
 com\xk\srhwzzqdn\manager\util\SysCodeHelper.class
 com\xk\srhwzzqdn\manager\assetControlArea\mapper\FundAssetMapper.class
 com\xk\srhwzzqdn\manager\system\mapper\SysMenuMapper.class
@@ -122,6 +124,7 @@ com\xk\srhwzzqdn\manager\assetControlArea\service\impl\StockAssetServiceImpl$AiA
 com\xk\srhwzzqdn\manager\memoryReceptionArea\controller\RowMemoryAccessController.class
 com\xk\srhwzzqdn\manager\system\service\impl\SysMenuServiceImpl.class
 com\xk\srhwzzqdn\manager\util\StockDataFetcher$RaceResult.class
+com\xk\srhwzzqdn\manager\memoryEngramArea\controller\MemoryEngramController.class
 com\xk\srhwzzqdn\manager\system\mapper\SysDictMapper.class
 com\xk\srhwzzqdn\manager\system\controller\SysRoleController.class
 com\xk\srhwzzqdn\manager\system\mapper\SysUserAndRoleRelationMapper.class
@@ -134,6 +137,7 @@ com\xk\srhwzzqdn\manager\system\service\impl\ValidateCodeServiceImpl.class
 com\xk\srhwzzqdn\manager\system\controller\MapperConfigurationController.class
 com\xk\srhwzzqdn\manager\trialExecutionArea\service\PredictionSimulateService.class
 com\xk\srhwzzqdn\manager\system\service\FileUploadService.class
+com\xk\srhwzzqdn\manager\memoryEngramArea\service\impl\MemoryEngramServiceImpl.class
 com\xk\srhwzzqdn\manager\assetControlArea\service\impl\FundAssetServiceImpl.class
 com\xk\srhwzzqdn\manager\system\controller\FileUploadController.class
 com\xk\srhwzzqdn\manager\assetControlArea\service\impl\ShortTermPickServiceImpl$Bar.class

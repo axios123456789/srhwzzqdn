@@ -17,7 +17,9 @@ com\xk\srhwzzqdn\model\entity\assetControl\MarketAnalysisDaily.class
 com\xk\srhwzzqdn\model\entity\system\SysUserRole.class
 com\xk\srhwzzqdn\model\entity\trialExecutionArea\SimulateLedger.class
 com\xk\srhwzzqdn\model\dto\trialExecutionArea\ReviewReportDto.class
+com\xk\srhwzzqdn\model\vo\memoryEngramArea\EngramTrendVo.class
 com\xk\srhwzzqdn\model\vo\personalObservationArea\AssetTypeStatisticsVo.class
+com\xk\srhwzzqdn\model\vo\memoryEngramArea\CommunicateDimensionVo.class
 com\xk\srhwzzqdn\model\vo\trialExecutionArea\PredictionReportVo$SituationStat.class
 com\xk\srhwzzqdn\model\dto\memoryReceptionArea\LifeMemoryDto.class
 com\xk\srhwzzqdn\model\vo\assetControl\AssetTransactionTypeGroupVo.class
@@ -50,8 +52,10 @@ com\xk\srhwzzqdn\model\entity\system\SysPersonInfo.class
 com\xk\srhwzzqdn\model\entity\memoryReceptionArea\LifeMemory.class
 com\xk\srhwzzqdn\model\entity\system\SysRoleMenu.class
 com\xk\srhwzzqdn\model\entity\system\SysMenu.class
+com\xk\srhwzzqdn\model\vo\memoryEngramArea\EngramCountVo.class
 com\xk\srhwzzqdn\model\vo\trialExecutionArea\ReviewReportVo$TradeKpi.class
 com\xk\srhwzzqdn\model\dto\system\SysUserDto.class
+com\xk\srhwzzqdn\model\vo\memoryEngramArea\EngramOverviewVo.class
 com\xk\srhwzzqdn\model\dto\memoryReceptionArea\LearnMemoryDto.class
 com\xk\srhwzzqdn\model\entity\assetControl\FundManagerAnalysis.class
 com\xk\srhwzzqdn\model\dto\memoryReceptionArea\RowMemoryDto.class
@@ -59,6 +63,7 @@ com\xk\srhwzzqdn\model\dto\system\DistributeMenuDto.class
 com\xk\srhwzzqdn\model\vo\assetControl\AssetStructureGroupVo.class
 com\xk\srhwzzqdn\model\entity\assetControl\StockBasic.class
 com\xk\srhwzzqdn\model\vo\common\GroupTextValueVo.class
+com\xk\srhwzzqdn\model\vo\memoryEngramArea\CommunicatorTopVo.class
 com\xk\srhwzzqdn\model\entity\assetControl\AssetTransaction.class
 com\xk\srhwzzqdn\model\vo\system\LoginVo.class
 com\xk\srhwzzqdn\model\entity\assetControl\ShortTermPickDaily.class
@@ -86,10 +91,12 @@ com\xk\srhwzzqdn\model\entity\memoryReceptionArea\RowMemoryConfiguration.class
 com\xk\srhwzzqdn\model\entity\trialExecutionArea\TransactionSystemTrial.class
 com\xk\srhwzzqdn\model\vo\trialExecutionArea\ReviewReportVo.class
 com\xk\srhwzzqdn\model\entity\assetControl\FundDividend.class
+com\xk\srhwzzqdn\model\vo\memoryEngramArea\CommunicateSummaryVo.class
 com\xk\srhwzzqdn\model\dto\memoryReceptionArea\CommunicateMemoryDto.class
 com\xk\srhwzzqdn\model\vo\assetControl\AssetTypeSummaryVO.class
 com\xk\srhwzzqdn\model\dto\trialExecutionArea\AutoGeneratePlanDto.class
 com\xk\srhwzzqdn\model\entity\system\SysDict.class
+com\xk\srhwzzqdn\model\vo\memoryEngramArea\EngramTypeStatVo.class
 com\xk\srhwzzqdn\model\dto\trialExecutionArea\PredictionReportDto.class
 com\xk\srhwzzqdn\model\entity\system\SysAdministrative.class
 com\xk\srhwzzqdn\model\vo\assetControl\AssetTransactionVo.class

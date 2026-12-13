@@ -4,21 +4,21 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7c463dfa-07c2-48f3-9628-87c000ccff26" name="Changes" comment="资产管制区-股票资产管理-13">
-      <change afterPath="$PROJECT_DIR$/srhwzzqdn-admin/src/api/trialExecutionArea/businessExperiment.js" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/srhwzzqdn-admin/src/views/trialExecutionArea/businessExperimentRunTabs/tabAppCommission.vue" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/srhwzzqdn-admin/src/views/trialExecutionArea/businessExperimentRunTabs/tabOverview.vue" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/srhwzzqdn-admin/src/views/trialExecutionArea/businessExperimentRunTabs/tabWealthManagement.vue" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/srhwzzqdn-manager/src/main/java/com/xk/srhwzzqdn/manager/trialExecutionArea/businessExperiment/controller/BusinessExperimentController.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/srhwzzqdn-manager/src/main/java/com/xk/srhwzzqdn/manager/trialExecutionArea/businessExperiment/mapper/BusinessExperimentMapper.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/srhwzzqdn-manager/src/main/java/com/xk/srhwzzqdn/manager/trialExecutionArea/businessExperiment/service/BusinessExperimentService.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/srhwzzqdn-manager/src/main/java/com/xk/srhwzzqdn/manager/trialExecutionArea/businessExperiment/service/impl/BusinessExperimentServiceImpl.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/srhwzzqdn-manager/src/main/resources/mapper/trialExecutionArea/BusinessExperimentMapper.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/srhwzzqdn-manager/target/classes/com/xk/srhwzzqdn/manager/trialExecutionArea/businessExperiment/controller/BusinessExperimentController.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/srhwzzqdn-manager/target/classes/com/xk/srhwzzqdn/manager/trialExecutionArea/businessExperiment/mapper/BusinessExperimentMapper.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/srhwzzqdn-manager/target/classes/com/xk/srhwzzqdn/manager/trialExecutionArea/businessExperiment/service/BusinessExperimentService.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/srhwzzqdn-manager/target/classes/com/xk/srhwzzqdn/manager/trialExecutionArea/businessExperiment/service/impl/BusinessExperimentServiceImpl.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/srhwzzqdn-manager/target/classes/mapper/trialExecutionArea/BusinessExperimentMapper.xml" afterDir="false" />
+    <list default="true" id="7c463dfa-07c2-48f3-9628-87c000ccff26" name="Changes" comment="试验开展区-商业试验开展-01">
+      <change afterPath="$PROJECT_DIR$/minioSource/data/.minio.sys/tmp/16d42a77-15cb-475a-ad2d-138a546c6ffa" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/srhwzzqdn-admin/src/api/memoryEngramRegion/memoryEngram.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/srhwzzqdn-manager/src/main/java/com/xk/srhwzzqdn/manager/memoryEngramArea/controller/MemoryEngramController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/srhwzzqdn-manager/src/main/java/com/xk/srhwzzqdn/manager/memoryEngramArea/mapper/MemoryEngramMapper.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/srhwzzqdn-manager/src/main/java/com/xk/srhwzzqdn/manager/memoryEngramArea/service/MemoryEngramService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/srhwzzqdn-manager/src/main/java/com/xk/srhwzzqdn/manager/memoryEngramArea/service/impl/MemoryEngramServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/srhwzzqdn-manager/src/main/resources/mapper/memoryEngramArea/MemoryEngramMapper.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/srhwzzqdn-model/src/main/java/com/xk/srhwzzqdn/model/vo/memoryEngramArea/CommunicateDimensionVo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/srhwzzqdn-model/src/main/java/com/xk/srhwzzqdn/model/vo/memoryEngramArea/CommunicateSummaryVo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/srhwzzqdn-model/src/main/java/com/xk/srhwzzqdn/model/vo/memoryEngramArea/CommunicatorTopVo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/srhwzzqdn-model/src/main/java/com/xk/srhwzzqdn/model/vo/memoryEngramArea/EngramCountVo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/srhwzzqdn-model/src/main/java/com/xk/srhwzzqdn/model/vo/memoryEngramArea/EngramOverviewVo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/srhwzzqdn-model/src/main/java/com/xk/srhwzzqdn/model/vo/memoryEngramArea/EngramTrendVo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/srhwzzqdn-model/src/main/java/com/xk/srhwzzqdn/model/vo/memoryEngramArea/EngramTypeStatVo.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/log.log" beforeDir="false" afterPath="$PROJECT_DIR$/log.log" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/minioSource/data/.minio.sys/buckets/.bloomcycle.bin/xl.meta" beforeDir="false" afterPath="$PROJECT_DIR$/minioSource/data/.minio.sys/buckets/.bloomcycle.bin/xl.meta" afterDir="false" />
@@ -27,7 +27,12 @@
       <change beforePath="$PROJECT_DIR$/minioSource/data/.minio.sys/buckets/.usage.json/xl.meta" beforeDir="false" afterPath="$PROJECT_DIR$/minioSource/data/.minio.sys/buckets/.usage.json/xl.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/minioSource/data/.minio.sys/buckets/srhwzzqdn-bucket/.usage-cache.bin.bkp/xl.meta" beforeDir="false" afterPath="$PROJECT_DIR$/minioSource/data/.minio.sys/buckets/srhwzzqdn-bucket/.usage-cache.bin.bkp/xl.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/minioSource/data/.minio.sys/buckets/srhwzzqdn-bucket/.usage-cache.bin/xl.meta" beforeDir="false" afterPath="$PROJECT_DIR$/minioSource/data/.minio.sys/buckets/srhwzzqdn-bucket/.usage-cache.bin/xl.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/srhwzzqdn-admin/src/views/trialExecutionArea/businessExperimentRun.vue" beforeDir="false" afterPath="$PROJECT_DIR$/srhwzzqdn-admin/src/views/trialExecutionArea/businessExperimentRun.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/srhwzzqdn-admin/src/views/memoryEngramRegion/communicateMemoryEngram.vue" beforeDir="false" afterPath="$PROJECT_DIR$/srhwzzqdn-admin/src/views/memoryEngramRegion/communicateMemoryEngram.vue" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/srhwzzqdn-manager/src/main/resources/application-dev.yml" beforeDir="false" afterPath="$PROJECT_DIR$/srhwzzqdn-manager/src/main/resources/application-dev.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/srhwzzqdn-manager/target/classes/application-dev.yml" beforeDir="false" afterPath="$PROJECT_DIR$/srhwzzqdn-manager/target/classes/application-dev.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/srhwzzqdn-manager/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/srhwzzqdn-manager/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/srhwzzqdn-model/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/srhwzzqdn-model/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/srhwzzqdn-model/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/srhwzzqdn-model/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -92,7 +97,7 @@
     <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
     <property name="WebServerToolWindowFactoryState" value="false" />
     <property name="aspect.path.notification.shown" value="true" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$/../../../../tellhow/tellhow_project" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/../../../../tellhow/tellhow_project_datahandle" />
     <property name="node.js.detected.package.eslint" value="true" />
     <property name="node.js.selected.package.eslint" value="(autodetect)" />
     <property name="nodejs_package_manager_path" value="npm" />
@@ -114,6 +119,17 @@
     </key>
   </component>
   <component name="RunManager">
+    <configuration default="true" type="ArquillianJUnit" factoryName="" nameIsGenerated="true">
+      <option name="arquillianRunConfiguration">
+        <value>
+          <option name="containerStateName" value="" />
+        </value>
+      </option>
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="ManagerApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
       <module name="srhwzzqdn-manager" />
       <extension name="coverage">
@@ -637,13 +653,105 @@
       <workItem from="1792496957439" duration="662000" />
       <workItem from="1792542914372" duration="7253000" />
       <workItem from="1792580141126" duration="677000" />
-    </task>
-    <task id="LOCAL-00133" summary="基金资产管理-39">
-      <created>1779632339090</created>
-      <option name="number" value="00133" />
-      <option name="presentableId" value="LOCAL-00133" />
-      <option name="project" value="LOCAL" />
-      <updated>1779632339090</updated>
+      <workItem from="1792629421358" duration="2650000" />
+      <workItem from="1792671957649" duration="667000" />
+      <workItem from="1792715567624" duration="1281000" />
+      <workItem from="1792756637881" duration="670000" />
+      <workItem from="1792809522998" duration="619000" />
+      <workItem from="1792897496558" duration="647000" />
+      <workItem from="1792974837735" duration="1273000" />
+      <workItem from="1793016081334" duration="664000" />
+      <workItem from="1793061101187" duration="1151000" />
+      <workItem from="1793147693842" duration="1234000" />
+      <workItem from="1793171803160" duration="669000" />
+      <workItem from="1793190074803" duration="632000" />
+      <workItem from="1793194996986" duration="639000" />
+      <workItem from="1793234061052" duration="1326000" />
+      <workItem from="1793281186049" duration="653000" />
+      <workItem from="1793320273284" duration="2436000" />
+      <workItem from="1793356427982" duration="1274000" />
+      <workItem from="1793412312786" duration="1833000" />
+      <workItem from="1793495029928" duration="626000" />
+      <workItem from="1793529904838" duration="626000" />
+      <workItem from="1793579652973" duration="771000" />
+      <workItem from="1793593150933" duration="630000" />
+      <workItem from="1793666005478" duration="1253000" />
+      <workItem from="1793704726294" duration="644000" />
+      <workItem from="1793752363389" duration="1241000" />
+      <workItem from="1793790938679" duration="633000" />
+      <workItem from="1793838648544" duration="672000" />
+      <workItem from="1793874791440" duration="644000" />
+      <workItem from="1793925268180" duration="627000" />
+      <workItem from="1793963138481" duration="643000" />
+      <workItem from="1794021405600" duration="640000" />
+      <workItem from="1794028099677" duration="624000" />
+      <workItem from="1794035741281" duration="622000" />
+      <workItem from="1794106931939" duration="632000" />
+      <workItem from="1794184344160" duration="1231000" />
+      <workItem from="1794221427215" duration="702000" />
+      <workItem from="1794270796211" duration="673000" />
+      <workItem from="1794310798338" duration="630000" />
+      <workItem from="1794357168684" duration="1311000" />
+      <workItem from="1794393322936" duration="628000" />
+      <workItem from="1794443672242" duration="932000" />
+      <workItem from="1794480705099" duration="636000" />
+      <workItem from="1794530071271" duration="1269000" />
+      <workItem from="1794566107485" duration="626000" />
+      <workItem from="1794667061508" duration="640000" />
+      <workItem from="1794716301221" duration="270000" />
+      <workItem from="1794716946857" duration="653000" />
+      <workItem from="1794789289002" duration="1619000" />
+      <workItem from="1794824427783" duration="651000" />
+      <workItem from="1794875687015" duration="2165000" />
+      <workItem from="1794912646395" duration="659000" />
+      <workItem from="1794961957215" duration="148000" />
+      <workItem from="1794962402751" duration="2457000" />
+      <workItem from="1794997649541" duration="644000" />
+      <workItem from="1795048381979" duration="1243000" />
+      <workItem from="1795085848374" duration="680000" />
+      <workItem from="1795134738353" duration="1824000" />
+      <workItem from="1795172386869" duration="866000" />
+      <workItem from="1795232397631" duration="624000" />
+      <workItem from="1795316742383" duration="624000" />
+      <workItem from="1795394045445" duration="679000" />
+      <workItem from="1795429962009" duration="638000" />
+      <workItem from="1795480511153" duration="1245000" />
+      <workItem from="1795516911877" duration="647000" />
+      <workItem from="1795566854792" duration="737000" />
+      <workItem from="1795604937485" duration="694000" />
+      <workItem from="1795653376041" duration="645000" />
+      <workItem from="1795689356592" duration="638000" />
+      <workItem from="1795739688344" duration="1309000" />
+      <workItem from="1795775475649" duration="636000" />
+      <workItem from="1795834049209" duration="634000" />
+      <workItem from="1795921597534" duration="629000" />
+      <workItem from="1795930182302" duration="675000" />
+      <workItem from="1795997973890" duration="644000" />
+      <workItem from="1796085192897" duration="635000" />
+      <workItem from="1796121066298" duration="678000" />
+      <workItem from="1796171831543" duration="3074000" />
+      <workItem from="1796207522283" duration="664000" />
+      <workItem from="1796258086576" duration="1250000" />
+      <workItem from="1796293379774" duration="664000" />
+      <workItem from="1796344411998" duration="1248000" />
+      <workItem from="1796382363552" duration="629000" />
+      <workItem from="1796440430549" duration="667000" />
+      <workItem from="1796527478932" duration="643000" />
+      <workItem from="1796603754924" duration="630000" />
+      <workItem from="1796640516065" duration="679000" />
+      <workItem from="1796690021545" duration="690000" />
+      <workItem from="1796728371616" duration="654000" />
+      <workItem from="1796776358315" duration="1220000" />
+      <workItem from="1796813297108" duration="629000" />
+      <workItem from="1796862788076" duration="1222000" />
+      <workItem from="1796902423693" duration="658000" />
+      <workItem from="1796904873479" duration="644000" />
+      <workItem from="1796949358567" duration="40000" />
+      <workItem from="1796949512162" duration="1235000" />
+      <workItem from="1796979064380" duration="644000" />
+      <workItem from="1796985644384" duration="643000" />
+      <workItem from="1797045025605" duration="637000" />
+      <workItem from="1797132824333" duration="3787000" />
     </task>
     <task id="LOCAL-00134" summary="基金资产管理-41">
       <created>1779720464710</created>
@@ -981,7 +1089,14 @@
       <option name="project" value="LOCAL" />
       <updated>1792549422531</updated>
     </task>
-    <option name="localTasksCounter" value="182" />
+    <task id="LOCAL-00182" summary="试验开展区-商业试验开展-01">
+      <created>1792629676881</created>
+      <option name="number" value="00182" />
+      <option name="presentableId" value="LOCAL-00182" />
+      <option name="project" value="LOCAL" />
+      <updated>1792629676881</updated>
+    </task>
+    <option name="localTasksCounter" value="183" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -1006,7 +1121,6 @@
     <option name="oldMeFiltersMigrated" value="true" />
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="试验开展区-交易系统试验-07" />
     <MESSAGE value="试验开展区-交易系统试验-08" />
     <MESSAGE value="试验开展区-交易系统试验-09" />
     <MESSAGE value="试验开展区-交易系统试验-10" />
@@ -1031,7 +1145,8 @@
     <MESSAGE value="资产管制区-股票资产管理-11" />
     <MESSAGE value="资产管制区-股票资产管理-12" />
     <MESSAGE value="资产管制区-股票资产管理-13" />
-    <option name="LAST_COMMIT_MESSAGE" value="资产管制区-股票资产管理-13" />
+    <MESSAGE value="试验开展区-商业试验开展-01" />
+    <option name="LAST_COMMIT_MESSAGE" value="试验开展区-商业试验开展-01" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
